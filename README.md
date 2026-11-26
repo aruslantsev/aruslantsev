@@ -20,7 +20,6 @@
 - [habrareader](https://github.com/aruslantsev/habrareader) — WIP project to save articles from Habr
 - [embedded](https://github.com/aruslantsev/embedded) — libraries for sensors, displays, and other embedded components
 - [coding-demo](https://github.com/aruslantsev/coding-demo) — various code examples and snippets
-- [uart-wifi-logger](https://github.com/aruslantsev/uart-wifi-logger) — UART/Wi‑Fi logging project
 
 ## Archived / older experiments
 
